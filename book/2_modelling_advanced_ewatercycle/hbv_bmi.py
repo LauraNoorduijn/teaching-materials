@@ -102,7 +102,7 @@ class HBV_Bmi(Bmi):
                 if self.P_dt > 0:
                     # if there is rain, no evap
                     self.Si    = self.Si + self.P_dt               # increase the storage
-                    self.Pe_dt = 0 # adjust if needed
+                    self.Pe_dt = np.maximum(
                     self.Si    = 0 # adjust if needed
                     self.Ei_dt = 0 # adjust if needed                         
                 else:
