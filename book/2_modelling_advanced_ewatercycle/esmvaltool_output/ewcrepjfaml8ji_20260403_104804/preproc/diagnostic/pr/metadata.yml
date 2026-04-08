@@ -1,0 +1,27 @@
+? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrepjfaml8ji_20260403_104804/preproc/diagnostic/pr/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_pr_gr_2025-2099.nc
+: activity: ScenarioMIP
+  alias: EC-Earth3
+  dataset: EC-Earth3
+  diagnostic: diagnostic
+  end_year: 2099
+  ensemble: r1i1p1f1
+  exp: ssp585
+  filename: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrepjfaml8ji_20260403_104804/preproc/diagnostic/pr/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_pr_gr_2025-2099.nc
+  frequency: day
+  grid: gr
+  institute:
+  - EC-Earth-Consortium
+  long_name: Precipitation
+  mip: day
+  modeling_realm:
+  - atmos
+  preprocessor: pr
+  project: CMIP6
+  recipe_dataset_index: 0
+  short_name: pr
+  standard_name: precipitation_flux
+  start_year: 2025
+  timerange: 2025/2099
+  units: kg m-2 s-1
+  variable_group: pr
+  version: v20200310

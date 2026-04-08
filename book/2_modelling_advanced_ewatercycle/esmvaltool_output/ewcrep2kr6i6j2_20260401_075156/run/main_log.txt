@@ -1,0 +1,130 @@
+ERROR   [44748] No input files found for Dataset:
+{'diagnostic': 'diagnostic',
+ 'variable_group': 'pr',
+ 'dataset': 'EC-Earth3',
+ 'project': 'CMIP6',
+ 'mip': 'day',
+ 'short_name': 'pr',
+ 'activity': 'CMIP',
+ 'alias': 'EC-Earth3',
+ 'ensemble': 'r1i1p1f1',
+ 'exp': 'historical',
+ 'frequency': 'day',
+ 'grid': 'gr',
+ 'institute': ['EC-Earth-Consortium'],
+ 'long_name': 'Precipitation',
+ 'modeling_realm': ['atmos'],
+ 'original_short_name': 'pr',
+ 'preprocessor': 'pr',
+ 'recipe_dataset_index': 0,
+ 'standard_name': 'precipitation_flux',
+ 'timerange': '2050/2050',
+ 'units': 'kg m-2 s-1'}
+supplementaries:
+  {'dataset': 'EC-Earth3',
+   'project': 'CMIP6',
+   'mip': 'fx',
+   'short_name': 'areacella',
+   'activity': 'CMIP',
+   'ensemble': 'r1i1p1f1',
+   'exp': 'historical',
+   'frequency': 'fx',
+   'grid': 'gr',
+   'institute': 'EC-Earth-Consortium',
+   'long_name': 'Grid-Cell Area for Atmospheric Grid Variables',
+   'modeling_realm': ['atmos', 'land'],
+   'original_short_name': 'areacella',
+   'standard_name': 'cell_area',
+   'units': 'm2'}
+session: 'ewcrep2kr6i6j2_20260401_075156'
+ERROR   [44748] Looked for files matching: /home/group7/.esmvaltool/downloads/CMIP6/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/*/pr_day_EC-Earth3_historical_r1i1p1f1_gr*.nc
+ERROR   [44748] Set 'log_level' to 'debug' to get more information
+ERROR   [44748] No input files found for Dataset:
+{'diagnostic': 'diagnostic',
+ 'variable_group': 'tas',
+ 'dataset': 'EC-Earth3',
+ 'project': 'CMIP6',
+ 'mip': 'day',
+ 'short_name': 'tas',
+ 'activity': 'CMIP',
+ 'alias': 'EC-Earth3',
+ 'ensemble': 'r1i1p1f1',
+ 'exp': 'historical',
+ 'frequency': 'day',
+ 'grid': 'gr',
+ 'institute': ['EC-Earth-Consortium'],
+ 'long_name': 'Near-Surface Air Temperature',
+ 'modeling_realm': ['atmos'],
+ 'original_short_name': 'tas',
+ 'preprocessor': 'tas',
+ 'recipe_dataset_index': 0,
+ 'standard_name': 'air_temperature',
+ 'timerange': '2050/2050',
+ 'units': 'K'}
+supplementaries:
+  {'dataset': 'EC-Earth3',
+   'project': 'CMIP6',
+   'mip': 'fx',
+   'short_name': 'areacella',
+   'activity': 'CMIP',
+   'ensemble': 'r1i1p1f1',
+   'exp': 'historical',
+   'frequency': 'fx',
+   'grid': 'gr',
+   'institute': 'EC-Earth-Consortium',
+   'long_name': 'Grid-Cell Area for Atmospheric Grid Variables',
+   'modeling_realm': ['atmos', 'land'],
+   'original_short_name': 'areacella',
+   'standard_name': 'cell_area',
+   'units': 'm2'}
+session: 'ewcrep2kr6i6j2_20260401_075156'
+ERROR   [44748] Looked for files matching: /home/group7/.esmvaltool/downloads/CMIP6/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/*/tas_day_EC-Earth3_historical_r1i1p1f1_gr*.nc
+ERROR   [44748] Set 'log_level' to 'debug' to get more information
+ERROR   [44748] No input files found for Dataset:
+{'diagnostic': 'diagnostic',
+ 'variable_group': 'rsds',
+ 'dataset': 'EC-Earth3',
+ 'project': 'CMIP6',
+ 'mip': 'day',
+ 'short_name': 'rsds',
+ 'activity': 'CMIP',
+ 'alias': 'EC-Earth3',
+ 'ensemble': 'r1i1p1f1',
+ 'exp': 'historical',
+ 'frequency': 'day',
+ 'grid': 'gr',
+ 'institute': ['EC-Earth-Consortium'],
+ 'long_name': 'Surface Downwelling Shortwave Radiation',
+ 'modeling_realm': ['atmos'],
+ 'original_short_name': 'rsds',
+ 'preprocessor': 'rsds',
+ 'recipe_dataset_index': 0,
+ 'standard_name': 'surface_downwelling_shortwave_flux_in_air',
+ 'timerange': '2050/2050',
+ 'units': 'W m-2'}
+supplementaries:
+  {'dataset': 'EC-Earth3',
+   'project': 'CMIP6',
+   'mip': 'fx',
+   'short_name': 'areacella',
+   'activity': 'CMIP',
+   'ensemble': 'r1i1p1f1',
+   'exp': 'historical',
+   'frequency': 'fx',
+   'grid': 'gr',
+   'institute': 'EC-Earth-Consortium',
+   'long_name': 'Grid-Cell Area for Atmospheric Grid Variables',
+   'modeling_realm': ['atmos', 'land'],
+   'original_short_name': 'areacella',
+   'standard_name': 'cell_area',
+   'units': 'm2'}
+session: 'ewcrep2kr6i6j2_20260401_075156'
+ERROR   [44748] Looked for files matching: /home/group7/.esmvaltool/downloads/CMIP6/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/*/rsds_day_EC-Earth3_historical_r1i1p1f1_gr*.nc
+ERROR   [44748] Set 'log_level' to 'debug' to get more information
+ERROR   [44748] Could not create all tasks
+ERROR   [44748] Missing data for preprocessor diagnostic/pr:
+- Missing data for Dataset: pr, day, CMIP6, EC-Earth3, CMIP, historical, r1i1p1f1, gr, supplementaries: areacella, fx
+ERROR   [44748] Missing data for preprocessor diagnostic/tas:
+- Missing data for Dataset: tas, day, CMIP6, EC-Earth3, CMIP, historical, r1i1p1f1, gr, supplementaries: areacella, fx
+ERROR   [44748] Missing data for preprocessor diagnostic/rsds:
+- Missing data for Dataset: rsds, day, CMIP6, EC-Earth3, CMIP, historical, r1i1p1f1, gr, supplementaries: areacella, fx

@@ -1,0 +1,10 @@
+ERROR   [2368] Could not create all tasks
+ERROR   [2368] In preprocessor function `extract_shape`: Unable to find 'shapefile: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/NewForcing/Tamakoshi Nadi.shp'
+ERROR   [2368] In preprocessor function `extract_shape`: Unable to find 'shapefile: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/NewForcing/Tamakoshi Nadi.shp'
+ERROR   [2368] In preprocessor function `extract_shape`: Unable to find 'shapefile: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/NewForcing/Tamakoshi Nadi.shp'
+ERROR   [2368] No such comm target registered: jupyter.widget.control
+WARNING [2368] No such comm: b5b23c16-5fcc-40fa-a2e3-863ed562a5c5
+ERROR   [2368] No such comm target registered: jupyter.widget.control
+WARNING [2368] No such comm: 602a013b-6f24-41ff-bd6f-e6e2013392db
+ERROR   [2368] No such comm target registered: jupyter.widget.control
+WARNING [2368] No such comm: 69884a6c-5aa4-43c2-affb-335751ec7335

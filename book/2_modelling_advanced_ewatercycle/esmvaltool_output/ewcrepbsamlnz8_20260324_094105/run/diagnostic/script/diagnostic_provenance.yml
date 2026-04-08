@@ -1,0 +1,36 @@
+? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrepbsamlnz8_20260324_094105/work/diagnostic/script/OBS6_ERA5_reanaly_1_day_pr_1980-1982.nc
+: ancestors:
+  - /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrepbsamlnz8_20260324_094105/preproc/diagnostic/pr/OBS6_ERA5_reanaly_1_day_pr_1980-1982.nc
+  authors:
+  - unmaintained
+  caption: Forcings for generic hydrological model
+  domains:
+  - global
+  projects:
+  - ewatercycle
+  references:
+  - acknow_project
+? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrepbsamlnz8_20260324_094105/work/diagnostic/script/OBS6_ERA5_reanaly_1_day_rsds_1980-1982.nc
+: ancestors:
+  - /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrepbsamlnz8_20260324_094105/preproc/diagnostic/rsds/OBS6_ERA5_reanaly_1_day_rsds_1980-1982.nc
+  authors:
+  - unmaintained
+  caption: Forcings for generic hydrological model
+  domains:
+  - global
+  projects:
+  - ewatercycle
+  references:
+  - acknow_project
+? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrepbsamlnz8_20260324_094105/work/diagnostic/script/OBS6_ERA5_reanaly_1_day_tas_1980-1982.nc
+: ancestors:
+  - /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrepbsamlnz8_20260324_094105/preproc/diagnostic/tas/OBS6_ERA5_reanaly_1_day_tas_1980-1982.nc
+  authors:
+  - unmaintained
+  caption: Forcings for generic hydrological model
+  domains:
+  - global
+  projects:
+  - ewatercycle
+  references:
+  - acknow_project

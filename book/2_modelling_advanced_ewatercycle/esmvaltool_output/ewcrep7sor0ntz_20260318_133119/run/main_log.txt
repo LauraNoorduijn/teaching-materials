@@ -1,0 +1,32 @@
+ERROR   [207777] Failed to run preprocessor function 'extract_shape' on the data
+[<iris 'Cube' of air_temperature / (K) (time: 1096; latitude: 721; longitude: 1440)>]
+loaded from original input file(s)
+[LocalFile('/data/shared/climate-data/obs6/Tier3/ERA5/OBS6_ERA5_reanaly_1_day_tas_2010-2010.nc'),
+ LocalFile('/data/shared/climate-data/obs6/Tier3/ERA5/OBS6_ERA5_reanaly_1_day_tas_2011-2011.nc'),
+ LocalFile('/data/shared/climate-data/obs6/Tier3/ERA5/OBS6_ERA5_reanaly_1_day_tas_2012-2012.nc')]
+with function argument(s)
+shapefile = PosixPath('/home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/Forcing/Shapefile.shp'),
+crop = True,
+decomposed = False
+ERROR   [207776] Failed to run preprocessor function 'extract_shape' on the data
+[<iris 'Cube' of precipitation_flux / (kg m-2 s-1) (time: 1096; latitude: 721; longitude: 1440)>]
+loaded from original input file(s)
+[LocalFile('/data/shared/climate-data/obs6/Tier3/ERA5/OBS6_ERA5_reanaly_1_day_pr_2010-2010.nc'),
+ LocalFile('/data/shared/climate-data/obs6/Tier3/ERA5/OBS6_ERA5_reanaly_1_day_pr_2011-2011.nc'),
+ LocalFile('/data/shared/climate-data/obs6/Tier3/ERA5/OBS6_ERA5_reanaly_1_day_pr_2012-2012.nc')]
+with function argument(s)
+shapefile = PosixPath('/home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/Forcing/Shapefile.shp'),
+crop = True,
+decomposed = False
+ERROR   [207778] Failed to run preprocessor function 'extract_shape' on the data
+[<iris 'Cube' of surface_downwelling_shortwave_flux_in_air / (W m-2) (time: 1096; latitude: 721; longitude: 1440)>]
+loaded from original input file(s)
+[LocalFile('/data/shared/climate-data/obs6/Tier3/ERA5/OBS6_ERA5_reanaly_1_day_rsds_2010-2010.nc'),
+ LocalFile('/data/shared/climate-data/obs6/Tier3/ERA5/OBS6_ERA5_reanaly_1_day_rsds_2011-2011.nc'),
+ LocalFile('/data/shared/climate-data/obs6/Tier3/ERA5/OBS6_ERA5_reanaly_1_day_rsds_2012-2012.nc')]
+with function argument(s)
+shapefile = PosixPath('/home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/Forcing/Shapefile.shp'),
+crop = True,
+decomposed = False
+ERROR   [178169] No such comm target registered: jupyter.widget.control
+WARNING [178169] No such comm: d95686c2-5f68-4a03-a3b7-0fb36a405dca

@@ -1,0 +1,28 @@
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: 3adeae46-d715-4dcf-a094-c1e3c89ea5b0
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: 502810f4-98ab-4ea3-832b-268659d2c491
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: cef83825-a1f0-40fc-a883-7ea221ccf6b3
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: 00b4ef67-cab6-4b47-9acf-2846bc900d9c
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: 33d1b095-552b-4ef3-a09e-340ac8b24791
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: b2d1efa7-3b28-4040-9763-df1fac7c7ab0
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: e4099d8d-e992-41dd-ae58-f71063c85e3f
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: ba23d80c-9f44-4ee9-9f44-2722f9729e74
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: 5095e924-b455-4b1d-ad16-56f09f2d2764
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: 23bebc21-c1b7-40c7-b1bb-1fca49f3d8a9
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: 63a7ca98-2c9b-4b61-9116-e5e6b1513108
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: fc0b4026-f006-44a5-ac02-849793531511
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: 9af47396-d777-4d8a-a867-4dbf1dc51c28
+ERROR   [312039] No such comm target registered: jupyter.widget.control
+WARNING [312039] No such comm: f9b90a2a-1ac0-4165-9b2d-92555a0211ad

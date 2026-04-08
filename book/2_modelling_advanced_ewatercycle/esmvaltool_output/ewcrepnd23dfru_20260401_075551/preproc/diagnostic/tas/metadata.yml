@@ -1,0 +1,27 @@
+? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrepnd23dfru_20260401_075551/preproc/diagnostic/tas/CMIP6_EC-Earth3_day_ssp245_r1i1p1f1_tas_gr_2050-2050.nc
+: activity: ScenarioMIP
+  alias: EC-Earth3
+  dataset: EC-Earth3
+  diagnostic: diagnostic
+  end_year: 2050
+  ensemble: r1i1p1f1
+  exp: ssp245
+  filename: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrepnd23dfru_20260401_075551/preproc/diagnostic/tas/CMIP6_EC-Earth3_day_ssp245_r1i1p1f1_tas_gr_2050-2050.nc
+  frequency: day
+  grid: gr
+  institute:
+  - EC-Earth-Consortium
+  long_name: Near-Surface Air Temperature
+  mip: day
+  modeling_realm:
+  - atmos
+  preprocessor: tas
+  project: CMIP6
+  recipe_dataset_index: 0
+  short_name: tas
+  standard_name: air_temperature
+  start_year: 2050
+  timerange: 2050/2050
+  units: K
+  variable_group: tas
+  version: v20200310

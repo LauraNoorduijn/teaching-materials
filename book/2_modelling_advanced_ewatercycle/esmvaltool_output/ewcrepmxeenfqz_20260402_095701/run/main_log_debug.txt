@@ -1,0 +1,10 @@
+2026-04-02 11:57:02,019 UTC [2368] ERROR   esmvalcore._recipe.recipe:747 Could not create all tasks
+2026-04-02 11:57:02,020 UTC [2368] ERROR   esmvalcore._recipe.recipe:749 In preprocessor function `extract_shape`: Unable to find 'shapefile: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/NewForcing/Tamakoshi Nadi.shp'
+2026-04-02 11:57:02,021 UTC [2368] ERROR   esmvalcore._recipe.recipe:749 In preprocessor function `extract_shape`: Unable to find 'shapefile: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/NewForcing/Tamakoshi Nadi.shp'
+2026-04-02 11:57:02,021 UTC [2368] ERROR   esmvalcore._recipe.recipe:749 In preprocessor function `extract_shape`: Unable to find 'shapefile: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/NewForcing/Tamakoshi Nadi.shp'
+2026-04-02 12:13:59,457 UTC [2368] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-02 12:13:59,461 UTC [2368] WARNING Comm:255 No such comm: b5b23c16-5fcc-40fa-a2e3-863ed562a5c5
+2026-04-02 12:54:55,534 UTC [2368] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-02 12:54:55,538 UTC [2368] WARNING Comm:255 No such comm: 602a013b-6f24-41ff-bd6f-e6e2013392db
+2026-04-02 13:33:40,251 UTC [2368] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-02 13:33:40,254 UTC [2368] WARNING Comm:255 No such comm: 69884a6c-5aa4-43c2-affb-335751ec7335

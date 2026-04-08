@@ -1,0 +1,6 @@
+{
+    "precipitation_file": "/home/group7/teaching-materials/book/Project/Forcing/Tamakoshi NadiForcingCMIP6_ssp245_20252100/CMIP6_EC-Earth3_day_ssp245_r1i1p1f1_pr_gr_2025-2099.nc",
+    "potential_evaporation_file": "/home/group7/teaching-materials/book/Project/Forcing/Tamakoshi NadiForcingCMIP6_ssp245_20252100/Derived_Makkink_evspsblpot.nc",
+    "parameters": "6.855,0.8855,691.425,3.5,0.257,8.71,0.08710000000000001,0.008585",
+    "initial_storage": "0,100,0,5"
+}

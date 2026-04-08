@@ -1,0 +1,36 @@
+? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep65fgom37_20260330_085718/work/diagnostic/script/CMIP6_EC-Earth3_day_historical_r1i1p1f1_pr_gr_1980-1982.nc
+: ancestors:
+  - /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep65fgom37_20260330_085718/preproc/diagnostic/pr/CMIP6_EC-Earth3_day_historical_r1i1p1f1_pr_gr_1980-1982.nc
+  authors:
+  - unmaintained
+  caption: Forcings for generic hydrological model
+  domains:
+  - global
+  projects:
+  - ewatercycle
+  references:
+  - acknow_project
+? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep65fgom37_20260330_085718/work/diagnostic/script/CMIP6_EC-Earth3_day_historical_r1i1p1f1_rsds_gr_1980-1982.nc
+: ancestors:
+  - /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep65fgom37_20260330_085718/preproc/diagnostic/rsds/CMIP6_EC-Earth3_day_historical_r1i1p1f1_rsds_gr_1980-1982.nc
+  authors:
+  - unmaintained
+  caption: Forcings for generic hydrological model
+  domains:
+  - global
+  projects:
+  - ewatercycle
+  references:
+  - acknow_project
+? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep65fgom37_20260330_085718/work/diagnostic/script/CMIP6_EC-Earth3_day_historical_r1i1p1f1_tas_gr_1980-1982.nc
+: ancestors:
+  - /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep65fgom37_20260330_085718/preproc/diagnostic/tas/CMIP6_EC-Earth3_day_historical_r1i1p1f1_tas_gr_1980-1982.nc
+  authors:
+  - unmaintained
+  caption: Forcings for generic hydrological model
+  domains:
+  - global
+  projects:
+  - ewatercycle
+  references:
+  - acknow_project

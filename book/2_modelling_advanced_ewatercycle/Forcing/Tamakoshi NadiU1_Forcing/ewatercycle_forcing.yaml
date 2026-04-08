@@ -1,0 +1,8 @@
+start_time: '1978-01-01T00:00:00Z'
+end_time: '1987-12-31T00:00:00Z'
+shape: Tamakoshi Nadi.shp
+filenames:
+  pr: OBS6_ERA5_reanaly_1_day_pr_1978-1987.nc
+  tas: OBS6_ERA5_reanaly_1_day_tas_1978-1987.nc
+  rsds: OBS6_ERA5_reanaly_1_day_rsds_1978-1987.nc
+  evspsblpot: Derived_Makkink_evspsblpot.nc

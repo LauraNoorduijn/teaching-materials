@@ -1,0 +1,13 @@
+auxiliary_data_dir: /data/shared/climate-data/aux
+input_files:
+- /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep2xk9f8ga_20260402_113722/preproc/diagnostic/pr/metadata.yml
+- /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep2xk9f8ga_20260402_113722/preproc/diagnostic/tas/metadata.yml
+- /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep2xk9f8ga_20260402_113722/preproc/diagnostic/rsds/metadata.yml
+log_level: info
+output_file_type: png
+plot_dir: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep2xk9f8ga_20260402_113722/plots/diagnostic/script
+recipe: ewcrep2xk9f8ga.yml
+run_dir: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep2xk9f8ga_20260402_113722/run/diagnostic/script
+script: script
+version: 2.11.1
+work_dir: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcrep2xk9f8ga_20260402_113722/work/diagnostic/script

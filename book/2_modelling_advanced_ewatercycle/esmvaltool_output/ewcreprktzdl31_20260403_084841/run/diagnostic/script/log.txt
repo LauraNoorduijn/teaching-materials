@@ -1,0 +1,103 @@
+2026-04-03 08:48:52,081 [52704] INFO     esmvaltool.diag_scripts.shared._base,524	Starting diagnostic script script with configuration:
+auxiliary_data_dir: /data/shared/climate-data/aux
+input_data:
+  ? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/pr/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_pr_gr_2050-2050.nc
+  : activity: ScenarioMIP
+    alias: EC-Earth3
+    dataset: EC-Earth3
+    diagnostic: diagnostic
+    end_year: 2050
+    ensemble: r1i1p1f1
+    exp: ssp585
+    filename: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/pr/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_pr_gr_2050-2050.nc
+    frequency: day
+    grid: gr
+    institute:
+    - EC-Earth-Consortium
+    long_name: Precipitation
+    mip: day
+    modeling_realm:
+    - atmos
+    preprocessor: pr
+    project: CMIP6
+    recipe_dataset_index: 0
+    short_name: pr
+    standard_name: precipitation_flux
+    start_year: 2050
+    timerange: 2050/2050
+    units: kg m-2 s-1
+    variable_group: pr
+    version: v20200310
+  ? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/rsds/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_rsds_gr_2050-2050.nc
+  : activity: ScenarioMIP
+    alias: EC-Earth3
+    dataset: EC-Earth3
+    diagnostic: diagnostic
+    end_year: 2050
+    ensemble: r1i1p1f1
+    exp: ssp585
+    filename: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/rsds/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_rsds_gr_2050-2050.nc
+    frequency: day
+    grid: gr
+    institute:
+    - EC-Earth-Consortium
+    long_name: Surface Downwelling Shortwave Radiation
+    mip: day
+    modeling_realm:
+    - atmos
+    preprocessor: rsds
+    project: CMIP6
+    recipe_dataset_index: 0
+    short_name: rsds
+    standard_name: surface_downwelling_shortwave_flux_in_air
+    start_year: 2050
+    timerange: 2050/2050
+    units: W m-2
+    variable_group: rsds
+    version: v20200310
+  ? /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/tas/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_tas_gr_2050-2050.nc
+  : activity: ScenarioMIP
+    alias: EC-Earth3
+    dataset: EC-Earth3
+    diagnostic: diagnostic
+    end_year: 2050
+    ensemble: r1i1p1f1
+    exp: ssp585
+    filename: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/tas/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_tas_gr_2050-2050.nc
+    frequency: day
+    grid: gr
+    institute:
+    - EC-Earth-Consortium
+    long_name: Near-Surface Air Temperature
+    mip: day
+    modeling_realm:
+    - atmos
+    preprocessor: tas
+    project: CMIP6
+    recipe_dataset_index: 0
+    short_name: tas
+    standard_name: air_temperature
+    start_year: 2050
+    timerange: 2050/2050
+    units: K
+    variable_group: tas
+    version: v20200310
+input_files:
+- /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/pr/metadata.yml
+- /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/tas/metadata.yml
+- /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/rsds/metadata.yml
+log_level: info
+output_file_type: png
+plot_dir: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/plots/diagnostic/script
+recipe: ewcreprktzdl31.yml
+run_dir: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/run/diagnostic/script
+script: script
+version: 2.11.1
+work_dir: /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/work/diagnostic/script
+
+2026-04-03 08:48:52,081 [52704] INFO     esmvaltool.diag_scripts.shared._base,563	Creating /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/work/diagnostic/script
+2026-04-03 08:48:52,082 [52704] INFO     esmvaltool.diag_scripts.shared._base,563	Creating /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/plots/diagnostic/script
+2026-04-03 08:48:52,082 [52704] INFO     copier.py,44	Copying /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/pr/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_pr_gr_2050-2050.nc to /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/work/diagnostic/script/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_pr_gr_2050-2050.nc
+2026-04-03 08:48:52,083 [52704] INFO     copier.py,44	Copying /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/tas/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_tas_gr_2050-2050.nc to /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/work/diagnostic/script/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_tas_gr_2050-2050.nc
+2026-04-03 08:48:52,087 [52704] INFO     copier.py,44	Copying /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/preproc/diagnostic/rsds/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_rsds_gr_2050-2050.nc to /home/group7/teaching-materials/book/2_modelling_advanced_ewatercycle/esmvaltool_output/ewcreprktzdl31_20260403_084841/work/diagnostic/script/CMIP6_EC-Earth3_day_ssp585_r1i1p1f1_rsds_gr_2050-2050.nc
+2026-04-03 08:48:52,092 [52704] INFO     esmvaltool.diag_scripts.shared._base,586	End of diagnostic script run.

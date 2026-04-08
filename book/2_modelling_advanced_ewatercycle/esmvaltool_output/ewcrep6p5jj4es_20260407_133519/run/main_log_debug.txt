@@ -1,0 +1,80 @@
+2026-04-07 15:35:20,138 UTC [312039] ERROR   esmvalcore._recipe.recipe:747 Could not create all tasks
+2026-04-07 15:35:20,140 UTC [312039] ERROR   esmvalcore._recipe.recipe:749 Missing data for preprocessor diagnostic/pr:
+- No input data available for years 2015-2024 in files:
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20000101-20001231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20010101-20011231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20020101-20021231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20030101-20031231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20040101-20041231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20050101-20051231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20060101-20061231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20070101-20071231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20080101-20081231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20090101-20091231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20100101-20101231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20110101-20111231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20120101-20121231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20130101-20131231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/pr/gr/v20200310/pr_day_EC-Earth3_historical_r1i1p1f1_gr_20140101-20141231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+2026-04-07 15:35:20,140 UTC [312039] ERROR   esmvalcore._recipe.recipe:749 Missing data for preprocessor diagnostic/tas:
+- No input data available for years 2015-2024 in files:
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20000101-20001231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20010101-20011231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20020101-20021231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20030101-20031231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20040101-20041231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20050101-20051231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20060101-20061231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20070101-20071231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20080101-20081231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20090101-20091231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20100101-20101231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20110101-20111231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20120101-20121231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20130101-20131231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/tas/gr/v20200310/tas_day_EC-Earth3_historical_r1i1p1f1_gr_20140101-20141231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+2026-04-07 15:35:20,141 UTC [312039] ERROR   esmvalcore._recipe.recipe:749 Missing data for preprocessor diagnostic/rsds:
+- No input data available for years 2015-2024 in files:
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20000101-20001231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20010101-20011231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20020101-20021231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20030101-20031231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20040101-20041231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20050101-20051231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20060101-20061231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20070101-20071231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20080101-20081231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20090101-20091231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20100101-20101231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20110101-20111231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20120101-20121231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20130101-20131231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+ESGFFile:CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3/historical/r1i1p1f1/day/rsds/gr/v20200310/rsds_day_EC-Earth3_historical_r1i1p1f1_gr_20140101-20141231.nc on hosts ['esg-dn2.nsc.liu.se', 'esgf.ceda.ac.uk']
+2026-04-07 16:44:24,132 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-07 16:44:24,135 UTC [312039] WARNING Comm:255 No such comm: 3adeae46-d715-4dcf-a094-c1e3c89ea5b0
+2026-04-07 16:54:10,865 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-07 16:54:10,868 UTC [312039] WARNING Comm:255 No such comm: 502810f4-98ab-4ea3-832b-268659d2c491
+2026-04-07 17:37:44,970 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-07 17:37:45,050 UTC [312039] WARNING Comm:255 No such comm: cef83825-a1f0-40fc-a883-7ea221ccf6b3
+2026-04-07 18:09:43,445 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-07 18:09:43,448 UTC [312039] WARNING Comm:255 No such comm: 00b4ef67-cab6-4b47-9acf-2846bc900d9c
+2026-04-07 18:09:58,047 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-07 18:09:58,050 UTC [312039] WARNING Comm:255 No such comm: 33d1b095-552b-4ef3-a09e-340ac8b24791
+2026-04-07 18:11:00,999 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-07 18:11:01,001 UTC [312039] WARNING Comm:255 No such comm: b2d1efa7-3b28-4040-9763-df1fac7c7ab0
+2026-04-07 18:31:34,770 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-07 18:31:34,773 UTC [312039] WARNING Comm:255 No such comm: e4099d8d-e992-41dd-ae58-f71063c85e3f
+2026-04-07 19:30:27,929 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-07 19:30:27,931 UTC [312039] WARNING Comm:255 No such comm: ba23d80c-9f44-4ee9-9f44-2722f9729e74
+2026-04-07 22:36:33,934 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-07 22:36:33,937 UTC [312039] WARNING Comm:255 No such comm: 5095e924-b455-4b1d-ad16-56f09f2d2764
+2026-04-07 23:01:20,656 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-07 23:01:20,660 UTC [312039] WARNING Comm:255 No such comm: 23bebc21-c1b7-40c7-b1bb-1fca49f3d8a9
+2026-04-08 00:28:19,456 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-08 00:28:19,459 UTC [312039] WARNING Comm:255 No such comm: 63a7ca98-2c9b-4b61-9116-e5e6b1513108
+2026-04-08 08:54:37,344 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-08 08:54:37,381 UTC [312039] WARNING Comm:255 No such comm: fc0b4026-f006-44a5-ac02-849793531511
+2026-04-08 08:56:24,161 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-08 08:56:24,164 UTC [312039] WARNING Comm:255 No such comm: 9af47396-d777-4d8a-a867-4dbf1dc51c28
+2026-04-08 09:05:39,889 UTC [312039] ERROR   ipykernel.comm:46 No such comm target registered: jupyter.widget.control
+2026-04-08 09:05:39,893 UTC [312039] WARNING Comm:255 No such comm: f9b90a2a-1ac0-4165-9b2d-92555a0211ad
